@@ -163,7 +163,7 @@ console.log(primaryGenres, secondaryGenres, otherGenres);
 // Spread can be used anywhere inside an array.
 
 // const newGenres = [ " epic" , ...genres];
-const newGenres = [ ...genres ," epic"];
+const newGenres = [ ...genres ,"epic"];
 newGenres
 
 
@@ -187,6 +187,7 @@ const updateBook = {
     pages: 10
 }
 console.log( updateBook)
+console.log( updateBook.pages)
 
 
 // Spread creates a new object.
@@ -198,7 +199,7 @@ console.log(updateBook.pages);
 // Properties from both objects are copied into a new object.
 
 const combineObj = {
-  ... book.translations,
+  ...book.translations,
   ...book.reviews
 }
 combineObj
