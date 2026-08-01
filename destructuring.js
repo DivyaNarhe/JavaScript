@@ -150,9 +150,28 @@ books;
 const book = getBook(4);
 book
 
-const { title, pages, publicationDate, author} = book;
-console.log( title , publicationDate, author , pages)
+// ---------------------- Object Destructuring ----------------------
+// Extract specific properties from an object and store them in variables.
+// Variable names must match the property names unless you rename them.
 
-const allTrans = book.translations;
-const { korean, spanish} = allTrans;
-console.log( korean, spanish);
+// React Connection:
+// Object destructuring is commonly used to access props or object properties.
+const { title, pages, publicationDate, author, genres } = book;
+console.log(title, publicationDate, author, pages);
+
+// Destructure properties directly from the nested translations object.
+
+const { korean, spanish } = book.translations;
+console.log(korean, spanish);
+
+
+// ---------------------- Array Destructuring ----------------------
+// Extract values from an array based on their position (index).
+// The first value goes to the first variable, the second value to the second variable.
+
+const [primaryGenres, secondaryGenres] = genres;
+console.log(primaryGenres, secondaryGenres);
+
+// React Connection:
+// Array destructuring is used with hooks like useState().
+// const [count, setCount] = useState(0);
